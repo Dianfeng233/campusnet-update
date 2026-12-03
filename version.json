@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "minVersion": "1.0.0",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.2.0/campusnet-update.zip",
-  "sha256": "d882726fd65eac761ee38c982437bf9958f9d894bd2f9b482da34f2c4244650f",
-  "size": 119373,
-  "notes": "首个支持检查更新的版本（登录失败提示窗、超时可设置、失败退避与验证码保护）",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.3.0/campusnet-update.zip",
+  "sha256": "5b767481846bdfffd28e878212ee8a9d918ee99d75059aa800237ba10773915f",
+  "size": 146125,
+  "notes": "加入检查更新与自动升级（可按小时自动检查，发现新版一键更新，失败可回滚）",
   "force": false,
   "pub": 1,
-  "sig": "IhsylyTOfSE1qw8nzDqGquoIIBwbLHA6v6EYwmth5Wlqe8ACz4TLhb1U+jOYoELxYyo+w1JgzH+SrBKYwtn2gEPLcG+8DKO6Ct6UtLfnDUiaZ3RwajmBaAprd9zOxyS012SaB/pWEgR6nI4Aa8qyucf9qgmRmCQDPH2SpvIBbNHd9gBom3u0DoMJ+ajf9RiXxWw5og891lwSQKcZfJXpyzOz0bfk61WXKhXgmIJr7Ku6ON5RuN/uCkRQp0tlGryI5dVqR5uANGZNHL+bHZefADC4SgMuBGRO87dWJJEpkTCvelYPqUGlcC6Y/DH0GFT6LKD/He3wVtj54AuToMrqow==",
-  "publishedAt": "2026-12-03T22:36:03+08:00"
+  "sig": "b9nspk0Ejo2d/m2BDSxqb1rtnzrs4K6fDVayy9//z4sRzl7MaHx3hHZe26g8rnvsKuKKyMRLli+WYXuifgMNAZE9qEEB4KG+kRK4bcaR0ZWMlSYhtaP/EMo+KQw5D886oe9Dra+hSJsC8r3Kzagt5VgHfxt50dZOoyeSuNsZ4/Wj544SjbnzADjYa+h3aUNnfzNcYoGNfGsXoD0RGDQVkWv3AzqS7MNr+lDOz+KCkS4BRRDqleiaono8fO3nQxst10k94WDvHF2WFAwgzWhvtwDE7xDLB19rIMZ3G+N4YPZOYy+jkMQH2F3nf955Sln7kPWmY2pGhMXF6TNZ2pxa0Q==",
+  "publishedAt": "2026-12-03T22:55:44+08:00"
 }
