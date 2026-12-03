@@ -1,1 +1,12 @@
-
+{
+  "version": "1.2.0",
+  "minVersion": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.2.0/campusnet-update.zip",
+  "sha256": "d882726fd65eac761ee38c982437bf9958f9d894bd2f9b482da34f2c4244650f",
+  "size": 119373,
+  "notes": "首个支持检查更新的版本（登录失败提示窗、超时可设置、失败退避与验证码保护）",
+  "force": false,
+  "pub": 1,
+  "sig": "IhsylyTOfSE1qw8nzDqGquoIIBwbLHA6v6EYwmth5Wlqe8ACz4TLhb1U+jOYoELxYyo+w1JgzH+SrBKYwtn2gEPLcG+8DKO6Ct6UtLfnDUiaZ3RwajmBaAprd9zOxyS012SaB/pWEgR6nI4Aa8qyucf9qgmRmCQDPH2SpvIBbNHd9gBom3u0DoMJ+ajf9RiXxWw5og891lwSQKcZfJXpyzOz0bfk61WXKhXgmIJr7Ku6ON5RuN/uCkRQp0tlGryI5dVqR5uANGZNHL+bHZefADC4SgMuBGRO87dWJJEpkTCvelYPqUGlcC6Y/DH0GFT6LKD/He3wVtj54AuToMrqow==",
+  "publishedAt": "2026-12-03T22:36:03+08:00"
+}
