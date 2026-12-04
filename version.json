@@ -1,12 +1,12 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "minVersion": "1.0.0",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.3.0/campusnet-update.zip",
-  "sha256": "82c054c98b54b2b5e6bff2b3a2a29c91b97140f5fa9427301185ad9686f7f9fc",
-  "size": 153312,
-  "notes": "设置面板改为可折叠 + 可拉伸，窗口不再一屏塞不下；修复检查更新后结果被刷掉、提示“没有拿到结果”的问题",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.3.1/campusnet-update.zip",
+  "sha256": "f129421d39be238386c11c9d4e3ddd31b9b3d6d6e11455ebd0f6e46b0cecaa70",
+  "size": 169682,
+  "notes": "四个 jsDelivr 镜像并发检查、取最新版本；面板显示命中CDN与线上版本；检查/更新都有进度弹窗",
   "force": false,
   "pub": 1,
-  "sig": "uAbpGg4mSs4gzsdxaYF+cujhuAGE8cIUTnoRnfgvv0nodNzkJ9wCA2cG9VggVBdrQ338F+ByHFrQQ5k7LU6j17ttl99cflnsVTdC4oL0IlPG9KK7yzhy4Koj4Cmr2TIRhO4L1hmss+hzWIh/GbLBfiCAonbNs8yrtI9oK3T03IoH42toQAJCc0V+PDA5ahFBlPS1E9+/Gy9IoVHnEARASvP2kG8wsfmVVWQTnk7qajz8PorN/dyML4FVz6U3hhEjlfr7XcKIpL1cs9Ajt+FCkmuUCkS+P1fBJRgzoICF/u15Ou+H4qQWiqcBWEwkgKSgGL8Ass7+ktskD6IPf8iMaQ==",
-  "publishedAt": "2026-12-03T23:13:14+08:00"
+  "sig": "WiRjozCFObR9RicSv14dAAA/uypHlo1NOiWjsu1Z1LBvth43g6/rvM1Lm7rDcEdKNWG+NSAKbaZIJGIgyKmme45QXAJKyWnafrnnevXXk32yakVj6FwDtKGCPU+FB5s1kdCaoDdUIG+BxTiIEbQDeEpC3zxbr/RxMp+38zHAvBZqJI5y9lfd/yhQ0cecoJqKVhnBOC+iuKfPx0fDkEBnkA1iAY1s+qhL3gCSOJ9W30c84og83pjJf7ICqW2pOG7ItIDLJFVHBwU54T4H38lyxL3VKpxOcUtIHSxNbiXTc1BeFSu9Qx//lGCSRq6syXOU44a3IiHXH/5IQGNPbwMc3A==",
+  "publishedAt": "2026-12-04T09:34:56+08:00"
 }
