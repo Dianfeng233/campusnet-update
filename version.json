@@ -1,12 +1,12 @@
 {
-  "version": "1.3.1",
+  "version": "1.4.0",
   "minVersion": "1.0.0",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.3.1/campusnet-update.zip",
-  "sha256": "f129421d39be238386c11c9d4e3ddd31b9b3d6d6e11455ebd0f6e46b0cecaa70",
-  "size": 169682,
-  "notes": "四个 jsDelivr 镜像并发检查、取最新版本；面板显示命中CDN与线上版本；检查/更新都有进度弹窗",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.0/campusnet-update.zip",
+  "sha256": "85c84afac1f10d87d16ac8725b12f324b5c51c474902d62555d2f88667b6b27d",
+  "size": 192476,
+  "notes": "新增",
   "force": false,
   "pub": 1,
-  "sig": "WiRjozCFObR9RicSv14dAAA/uypHlo1NOiWjsu1Z1LBvth43g6/rvM1Lm7rDcEdKNWG+NSAKbaZIJGIgyKmme45QXAJKyWnafrnnevXXk32yakVj6FwDtKGCPU+FB5s1kdCaoDdUIG+BxTiIEbQDeEpC3zxbr/RxMp+38zHAvBZqJI5y9lfd/yhQ0cecoJqKVhnBOC+iuKfPx0fDkEBnkA1iAY1s+qhL3gCSOJ9W30c84og83pjJf7ICqW2pOG7ItIDLJFVHBwU54T4H38lyxL3VKpxOcUtIHSxNbiXTc1BeFSu9Qx//lGCSRq6syXOU44a3IiHXH/5IQGNPbwMc3A==",
-  "publishedAt": "2026-12-04T09:34:56+08:00"
+  "sig": "UYVUq5bI7ECJGkCuGqqZ7J++DBti6BH08m9qeBcRxm8aTu0b2vXaM2setFWtf670GYsy4bsujDvMKQAwZjiksP1wC9g6t+mgUKckfbIMGohmY8BuqCDsb3FyW93yRvaTg0WoepFAYJJ/2bHuEG/AZm6rckI4tkkxKdf63eh2cMaBMxXTZgri6rQY9HfKVsAbjIW/R0OnKfRLl7yJbiJKCs4bjXyuboxJgNbrgMF2qqdg00+xh+wY86zzWSAuzwpVhirLzKDJFNRZj9CIw7OimoGjEHDEcJzZCOaBm3V+YAcoj2SpXX55E7+i6E+blEZ8HOa6lai7fP4WhNp6Rzob0Q==",
+  "publishedAt": "2026-12-04T12:43:08+08:00"
 }
