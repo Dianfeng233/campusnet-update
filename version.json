@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "minVersion": "1.0.0",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.1/campusnet-update.zip",
-  "sha256": "17d1962ce45ab7ce925a361c890fa2dffe75cf86f2e1c1802c4595411681da17",
-  "size": 196897,
-  "notes": "修复断网重连、支持多网卡自选",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.2/campusnet-update.zip",
+  "sha256": "947a6106f2e609d4602b3021f418e37e4ea2f2f12215c32dcc4b575327b4e400",
+  "size": 200654,
+  "notes": "新增有线接入：网线插上也自动登录，面板单独开关，可选自动判断是否校园网；更新改为下载后确认再安装",
   "force": false,
   "pub": 1,
-  "sig": "deMjrhgKxAxyX95PE6Sok6L5Yuly/NaMKbgWbOQDj7tVoa9iOdgKJ6LDLiKr5pouVluNxkVGJUlzRU7mOMefifwACb1cqMf9P9EzutzUoOLqTuz+VvXM48nlzCJjXL1f/o0sbIltIbrO5kQ1xnuJwaici1royovMmU3d3diHMn32TKvxgwZYuHo5p2RWbZOh/FZ2qYoSDiFp3m0vfdNTnoBMDFG4xQHBG1lyJfyMRVrdBLknFO47BjzZwXNZCe692ogaBpkbKKH9rINPyHNdr1iCmdHWAfg4pOnA8A+PwZ1H3TNebEF1I0WIzazlMPCN1+szdWaTEAzWU0g1ntb6/A==",
-  "publishedAt": "2026-12-04T13:52:53+08:00"
+  "sig": "RN/BvKxuFo6Pmy2XyJ8OJlo6MB7AtxNmpXf4kF+1cEp8iPS18dR/wY52UDrILg0DWiiLLNiAFM2XoCAHeJrSpxH6y/i/jeU0+yQ06t8NjRpMc8rDVxLl+OD7m0Ero0cXKd5yM6MUaRu6yNjfvdlP7AY2SYphhVRlEq6uHUJNvtmsgIupYHmOwTSjKO0L+ZNTnvUXQsq6tagIinOcJm81iuxZZnCA4cJB8kGzj0PbG4TKwaD426JCQas2ZR7auMJG0qPPbXtpqtpB2Brnt+nnfsXUrG3T+cN6c9D3jzIhxNf6uPQv5xQsSgSolYo+oAH4tbx9ziyRY7TfKVdfPvG1yw==",
+  "publishedAt": "2026-12-04T17:10:30+08:00"
 }
