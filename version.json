@@ -1,12 +1,12 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "minVersion": "1.0.0",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.3/campusnet-update.zip",
-  "sha256": "8e861270c99b74e9b9fc229742bdc9665014d2d948ff5393a4355de496e02f1c",
-  "size": 229944,
-  "notes": "新增双门户：10 段 与 59 段 ，可自动识别也可手动指定，默认 10 段，运营商后缀按门户自动换算；修复有线判断（不再误判 59 段地址、IP/MAC 按承载网卡取、等 DHCP）；修复 801 端口不通时干等十几秒；新增「启用无线自动登录」总开关，关掉后完全不碰无线；提示窗按钮提亮可见，门户网关卡移到授权状态下方",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.4/campusnet-update.zip",
+  "sha256": "4f97162b5c16c55530607042b86626ff60f3f609f534c48940ad32edbd0c054e",
+  "size": 250743,
+  "notes": "检查更新增加 GitHub raw 两路兜底；下载文件限 8KB",
   "force": false,
   "pub": 1,
-  "sig": "fGWyl3XLUtWtmHn0gsYBT2kOTThvaVzZ23MOfrUogzza7+ryl1ItGw47Ols8m5V1hPpFJf0HhBEK2V5w/fcBI64vuQICA6WWF6goCOkyRVAoQ4TniAoQg1RsgyB/TUyjXV7P7DG3gT7nmF4gcHyInYC7iNEkdlzsg6OHbU2DPC6h4szLQ9Ink6FFmMYZsRridoZxkfwL+PaI/mlNJMaw+42/wtgq4uF96troX5aBQOFY7oYZCUX/Hdm0N77lSIvx1rP5hb0wu+w0abl7Y7zW4B7ALr6CQKGuUMtMPPzz9KHPPjjkozf22sN53NynNX4pyo+bcX0DsLXzJYMdqfWIaw==",
-  "publishedAt": "2026-12-04T19:19:48+08:00"
+  "sig": "QZalEkeBGG4M7AVhPjVECtMTxHHqnyAqqGnbNz4iYE6pUk560G538Y89gkwtS1DwaiVeWbXkhqne/GFgANLfLt64h1KI4Ieo6ykJP+2jqylSOucL4e9E42tmoLNHY98CtjZ4EPlrkhh0w6XzvAzH1hnK34AlZIvbN/ZjBYr15r8Y2C+UUGXob8DP4hWn9wbM4fRLypvVL//k0Cez/yTJi3oGuL1ptu7oRJtVoUHkjGC8K9v3Kmqj6AhM8W4Z8iPhHULIO4ksO6QFEwsLHSD8NKN2ZPiPgvNM6EF98wvMOBQQdj9pIx7y2B+deGNiKc4EdlzmsTNe2cfIE3KGkLPiVA==",
+  "publishedAt": "2026-12-04T23:55:04+08:00"
 }
