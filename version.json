@@ -1,12 +1,12 @@
 {
-    "version":  "1.4.5",
+    "version":  "1.4.6",
     "minVersion":  "1.0.0",
-    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.5/campusnet-update.zip",
-    "sha256":  "e688bf8b8c9e6ab14cd26e8ca1a4e4a8ad7dd9de43fb1e9d1155f790988353af",
-    "size":  252619,
-    "notes":  "更简洁；新增「能正常访问的路数（x/6）」；修复下载进度条一直停在 0% 的问题；文档精简。",
+    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.6/campusnet-update.zip",
+    "sha256":  "5e4ede01d0a1ec59294fdd2fbbf41db8f3c16b415fcaad404ecfe223db974cab",
+    "size":  259769,
+    "notes":  "优化网络逻辑。",
     "force":  false,
     "pub":  1,
-    "sig":  "flc/ofLMkxr5eB2iC77MG53cfwmOtsReb4qaZRpi0vatBiLsiPWS8u9FtgmRF+TSpHeg324ZPheXp3pgJmwqHe33lRdbpMuyOSA07XDLAxKvHBakd/P+YWKVdYaHWjqtyG4983q9t/4aPMbUTnfSH2JshaE2bp7ZYCtKNor9zTgT5sDmQM8amim5ElOLJmI7nMgT2Vnq0CJIStFDtqaM5pDKOxluH0R9ardSasxjXEbtWzy5YLuFWBa8Cuuh67yRs2V/zqOqsF+hpQr3YNix8MfEQhHHrsEkEqq+Dxj/sTEpL9+R75NwQHNh6latDGSStrVZCZxSABPajiAeqhbzLg==",
-    "publishedAt":  "2026-12-05T10:34:51+08:00"
+    "sig":  "uHwe9qtzMiBZeOSfT2dINnunwYSWj8YED63Jd8LDxU2kMm0C00zdcNN+W2fY7pM+uKZ4577D2RDHuZDXLbelORvH4QM3IrSWwVJWOc2SgQV91G+Cq9ckH2oq24346o96qRHMaF8oJSZQKkIr5ZvVfAlmoSfu6IY8fJALXpqYmdbjbRgjUjknZ7NaAI3mS2Wox6DAK1lz/bisAX/MQNVqZJ4OGrHAjkbswg0vsePva/4pgZOUVxPuk3ntk1fAFH6yiCRi/3v9YgXk17KfhghjfTAIxlwlLzrvavrf4U72miebIjnVfLp4PyqI9a8psENOd+gZkPK4AIDXHmM+six5Rw==",
+    "publishedAt":  "2026-12-05T11:22:41+08:00"
 }
