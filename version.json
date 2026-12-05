@@ -1,12 +1,12 @@
 {
-  "version": "1.4.4",
-  "minVersion": "1.0.0",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.4/campusnet-update.zip",
-  "sha256": "4f97162b5c16c55530607042b86626ff60f3f609f534c48940ad32edbd0c054e",
-  "size": 250743,
-  "notes": "检查更新增加 GitHub raw 两路兜底；下载文件限 8KB",
-  "force": false,
-  "pub": 1,
-  "sig": "QZalEkeBGG4M7AVhPjVECtMTxHHqnyAqqGnbNz4iYE6pUk560G538Y89gkwtS1DwaiVeWbXkhqne/GFgANLfLt64h1KI4Ieo6ykJP+2jqylSOucL4e9E42tmoLNHY98CtjZ4EPlrkhh0w6XzvAzH1hnK34AlZIvbN/ZjBYr15r8Y2C+UUGXob8DP4hWn9wbM4fRLypvVL//k0Cez/yTJi3oGuL1ptu7oRJtVoUHkjGC8K9v3Kmqj6AhM8W4Z8iPhHULIO4ksO6QFEwsLHSD8NKN2ZPiPgvNM6EF98wvMOBQQdj9pIx7y2B+deGNiKc4EdlzmsTNe2cfIE3KGkLPiVA==",
-  "publishedAt": "2026-12-04T23:55:04+08:00"
+    "version":  "1.4.5",
+    "minVersion":  "1.0.0",
+    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.5/campusnet-update.zip",
+    "sha256":  "e688bf8b8c9e6ab14cd26e8ca1a4e4a8ad7dd9de43fb1e9d1155f790988353af",
+    "size":  252619,
+    "notes":  "更简洁；新增「能正常访问的路数（x/6）」；修复下载进度条一直停在 0% 的问题；文档精简。",
+    "force":  false,
+    "pub":  1,
+    "sig":  "flc/ofLMkxr5eB2iC77MG53cfwmOtsReb4qaZRpi0vatBiLsiPWS8u9FtgmRF+TSpHeg324ZPheXp3pgJmwqHe33lRdbpMuyOSA07XDLAxKvHBakd/P+YWKVdYaHWjqtyG4983q9t/4aPMbUTnfSH2JshaE2bp7ZYCtKNor9zTgT5sDmQM8amim5ElOLJmI7nMgT2Vnq0CJIStFDtqaM5pDKOxluH0R9ardSasxjXEbtWzy5YLuFWBa8Cuuh67yRs2V/zqOqsF+hpQr3YNix8MfEQhHHrsEkEqq+Dxj/sTEpL9+R75NwQHNh6latDGSStrVZCZxSABPajiAeqhbzLg==",
+    "publishedAt":  "2026-12-05T10:34:51+08:00"
 }
