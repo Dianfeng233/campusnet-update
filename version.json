@@ -1,12 +1,12 @@
 {
-    "version":  "1.4.7",
+    "version":  "1.4.8",
     "minVersion":  "1.0.0",
-    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.7/campusnet-update.zip",
-    "sha256":  "55ea452831d83f0e41b431348259cf3ddadf396f402432b23d6e48854a1dc020",
-    "size":  261629,
-    "notes":  "优化网络使用体验。",
+    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.8/campusnet-update.zip",
+    "sha256":  "b7f0e1b1f666b253f2fae341eebbd229b29aab08f5bd6256f04cedb416e45cd7",
+    "size":  275438,
+    "notes":  "修复查看状态双窗口，更新包已包含启动脚本。",
     "force":  false,
     "pub":  1,
-    "sig":  "dr3LTZfUiXK73W8r0YOaT8FPP7+fbtU0BRvc/swH/jFoz4CP0OSLJuBV+Ne9kWIpnI3o2syC18hKjpMEEryX3pIut8H1j89LqXo00K/tXhl32EegXvzjCcSxEV32uL7bMxd3MFhJLTx7JFQtyl7UE8610pnAz+8Gaj5P2o3qODVFtXB9lV3rrXozEucqidGvQivQbn9l71K9hpow0DWDYlkmF0YRjwUXnYpBQocyziVl0kR1tae6+dA575/gJHaMJJC/kKMbBYlhg0k+sLKSXUeHjTDVMKqPEe4AHbZ92k1F0j+7D3S5C7ivv5r5pT+q2wszkcG7edq2Bja1fCbPXQ==",
-    "publishedAt":  "2026-12-05T18:09:21+08:00"
+    "sig":  "tsXZZAMszjr3MheGzjvZU23rlpPmhHKAPN3vFhBXPWxCfv4tIOSL5iEyGjDt/sOVCXpje9k4c9OGt2xburVL1nFvkNJq7Chmwgu9jCxh6QNCNhLTzEsdTAbiZJ5v5M6R5G8i8xDWpKUnRArM/sNtccKe41Uebjl3qd29YccPW9FAE1SGsixmxV/R42VBELqVXy++atBxKfnAEVoPO3tsuSb/oMswHkFc73xBIY+4y4dHsjZFZhbOs0t5AnVz6OlEDQS7bk7lFNonuCzWwVCAnr/w5MRi2lx+fIlseBVgeLaXEAI+3xWY9NX/5jUQlbhiYF4SV8ZsJjfbFCVuy4uTiA==",
+    "publishedAt":  "2026-12-06T12:37:02+08:00"
 }
