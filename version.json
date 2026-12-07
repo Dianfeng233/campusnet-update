@@ -1,12 +1,12 @@
 {
-    "version":  "1.4.8",
+    "version":  "1.4.9",
     "minVersion":  "1.0.0",
-    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.8/campusnet-update.zip",
-    "sha256":  "b7f0e1b1f666b253f2fae341eebbd229b29aab08f5bd6256f04cedb416e45cd7",
-    "size":  275438,
-    "notes":  "修复查看状态双窗口，更新包已包含启动脚本。",
+    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.9/campusnet-update.zip",
+    "sha256":  "5fa7c47430c7bbff0ab8ea933ece0dad2df266a257545d8c7a8f786f4d462aca",
+    "size":  850431,
+    "notes":  "日志脱敏；授权防回滚：旧授权文件不能再用，改系统时间也会被拦；修复查看状态双窗口，更新包已包含启动脚本。",
     "force":  false,
     "pub":  1,
-    "sig":  "tsXZZAMszjr3MheGzjvZU23rlpPmhHKAPN3vFhBXPWxCfv4tIOSL5iEyGjDt/sOVCXpje9k4c9OGt2xburVL1nFvkNJq7Chmwgu9jCxh6QNCNhLTzEsdTAbiZJ5v5M6R5G8i8xDWpKUnRArM/sNtccKe41Uebjl3qd29YccPW9FAE1SGsixmxV/R42VBELqVXy++atBxKfnAEVoPO3tsuSb/oMswHkFc73xBIY+4y4dHsjZFZhbOs0t5AnVz6OlEDQS7bk7lFNonuCzWwVCAnr/w5MRi2lx+fIlseBVgeLaXEAI+3xWY9NX/5jUQlbhiYF4SV8ZsJjfbFCVuy4uTiA==",
-    "publishedAt":  "2026-12-06T12:37:02+08:00"
+    "sig":  "YDMUkBsT+D5IkRTSmplYLulWqI32Q9NQU/f8EudnZ+9GAYhb0hjCmTVBElnBEScliuJNMGAK9ryGXoSVIi4lyBqUsF8EDads1+ZoW57EPLQuvU0JvQWNe6mNey05Ls8qB6vAvblvjNwgjhYSOooued8Wzj9iRDnUKXmI1BTu6im0SOtgK2GNJ9KJKrUJ+NZ/+FWdRUJHlhqF0Byb68LBE7WzMDaZn4GN83Lt5Ws6SS/ExoaqsJaCoQbZIBSdFWVhH5RXFAj+8OVrYGf9jG1mPCxVEJRnBZRQsNCZjeAJZ9+sCRJAT8NTOMP1kxcK8139IjaKyljQfcjHuByR4ihKfg==",
+    "publishedAt":  "2026-12-07T20:24:19+08:00"
 }
