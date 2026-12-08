@@ -1,0 +1,7 @@
+{
+  "versionCode": 24,
+  "versionName": "1.0.1",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v24.apk",
+  "sha256": "a9d4012d35261d026f650140dda063a3df875456633f1500bca683740fb0278f",
+  "notes": "1.0.1 只认校园网：登录前先判断当前 WiFi 是不是校园网（名字在白名单 / IP 在校内网段 / 直接碰一下校园门户），确认是才发登录；不是校园网就什么都不做，不登录、不占 WiFi、不催你连。"
+}
