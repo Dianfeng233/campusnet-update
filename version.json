@@ -1,12 +1,12 @@
 {
-    "version":  "1.4.9",
+    "version":  "1.4.10",
     "minVersion":  "1.0.0",
-    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.9/campusnet-update.zip",
-    "sha256":  "5fa7c47430c7bbff0ab8ea933ece0dad2df266a257545d8c7a8f786f4d462aca",
-    "size":  850431,
-    "notes":  "日志脱敏；授权防回滚：旧授权文件不能再用，改系统时间也会被拦；修复查看状态双窗口，更新包已包含启动脚本。",
+    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.10/campusnet-update.zip",
+    "sha256":  "362fbbbae7b3c83aebd4cffd67c45b87cf545143c0c97c9d80908d3898f4901e",
+    "size":  962965,
+    "notes":  "v1.4.10 新增工具箱，新增「获取手机版」， WiFi 扫描一键加白名单。",
     "force":  false,
     "pub":  1,
-    "sig":  "YDMUkBsT+D5IkRTSmplYLulWqI32Q9NQU/f8EudnZ+9GAYhb0hjCmTVBElnBEScliuJNMGAK9ryGXoSVIi4lyBqUsF8EDads1+ZoW57EPLQuvU0JvQWNe6mNey05Ls8qB6vAvblvjNwgjhYSOooued8Wzj9iRDnUKXmI1BTu6im0SOtgK2GNJ9KJKrUJ+NZ/+FWdRUJHlhqF0Byb68LBE7WzMDaZn4GN83Lt5Ws6SS/ExoaqsJaCoQbZIBSdFWVhH5RXFAj+8OVrYGf9jG1mPCxVEJRnBZRQsNCZjeAJZ9+sCRJAT8NTOMP1kxcK8139IjaKyljQfcjHuByR4ihKfg==",
-    "publishedAt":  "2026-12-07T20:24:19+08:00"
+    "sig":  "LGgbKXfWBuZ94Ye8z5uzwiLnzn1s/q+mRLcqT4a1nu2XmzEziQcYCpKT8jhISGRwngpsOeL2d0evGyZET+od1pLhi4K1cCysX6XnJFxywr62wR2dhN+gTTANjQrouXmPgO/kVliC76muI0Q5tsWqph6slMqE7eEGAXoaTm/TeKufTihQmB+yfxVCoyQLMCdHOKpkvp2iAINiORY9+DLvTN1nqq3gkbk6xT7UdDqgQClJKfpdz+DajXtQApinerhRQlT6zz6HyZI0CwoFSkXbOSwVqOEbdUlepTMJtzPqaANynrHutct6s4VjW1pizIsq4vdFpiM0wiRGcTfGTXFY5g==",
+    "publishedAt":  "2026-12-10T21:00:17+08:00"
 }
