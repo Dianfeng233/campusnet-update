@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
+  "versionCode": 26,
   "versionName": "1.0.1",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v25.apk",
-  "sha256": "00d30a640429e82b06670f6234d84ade1c1cc3f0e311dcfc67b15546480d3693",
-  "notes": "1.0.1（v25）：联网核验两条线路并行，每条各自重试，整次最多等 60 秒；有一条通了就算成功，直接放过，不显示另一条的结果；两条都没通才列出每条的失败原因（超时 / 握手失败 / HTTP 状态码 / 授权不对）。登录前仍先判断是不是校园网，不是就不操作。"
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v26.apk",
+  "sha256": "9f718622a92b5cb6f0a174bde0faec45af2526f97597eb0047ca31a084c6f1a1",
+  "notes": "1.0.1（v26）：联网取授权改成 8 条线路同时并行（2 条授权线路 + 6 条 GitHub 兜底），前两条各试两次、兜底各试一次，整次最多等 60 秒；有一条通了就算成功，直接放过，不显示其他线路的结果；全部失败才列出每条的失败原因。登录前仍先判断是不是校园网，不是就不操作。"
 }
