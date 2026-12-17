@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.0",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/android/CampusNet-1.0.0.apk",
-  "sha256": "b9c17f8643c56ccbe907431cfb4c69924690913fc583a4da031218bf07ab450a",
-  "notes": "v20 保活加固：新增系统闹钟看门狗，每 8 分钟自检一次，巡检被 ROM 掐掉会自动拉起；首次打开提醒把应用设为「电池不优化」；保活体检新增「上次巡检」（距今多久，超时直接标异常）与「看门狗」两行；服务加了 stopWithTask=false 并在任务被划掉时补挂闹钟。"
+  "versionCode": 31,
+  "versionName": "1.0.1",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v31.apk",
+  "sha256": "7ab8d6cb372a1e74a4a1048c2cd180a5b62bba9dba14b632e858406753648fd2",
+  "notes": "1.0.1（v31）：① 联网取授权 8 条线路同时并行（2 条授权线路 + 6 条 GitHub 兜底），等每条都出结论或 60 秒到点，再取 issued 最新的那份落盘；界面会提示预计最多 1 分钟。② 兜底路径改成仓库 licenses 分支的 license-<设备码>.dat，原来那条路径不存在所以一直 404。③ 证书固定清单不再否决系统信任通过的站点，raw.githubusercontent 与 github.com 恢复可用。④ 取授权改走系统默认路由，加速器/VPN 生效，不再绑死某个网络出口。"
 }

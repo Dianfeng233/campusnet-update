@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
+  "versionCode": 31,
   "versionName": "1.0.1",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v26.apk",
-  "sha256": "9f718622a92b5cb6f0a174bde0faec45af2526f97597eb0047ca31a084c6f1a1",
-  "notes": "1.0.1（v26）：联网取授权改成 8 条线路同时并行（2 条授权线路 + 6 条 GitHub 兜底），前两条各试两次、兜底各试一次，整次最多等 60 秒；有一条通了就算成功，直接放过，不显示其他线路的结果；全部失败才列出每条的失败原因。登录前仍先判断是不是校园网，不是就不操作。"
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v31.apk",
+  "sha256": "7ab8d6cb372a1e74a4a1048c2cd180a5b62bba9dba14b632e858406753648fd2",
+  "notes": "1.0.1（v31）：① 联网取授权 8 条线路同时并行（2 条授权线路 + 6 条 GitHub 兜底），等每条都出结论或 60 秒到点，再取 issued 最新的那份落盘；界面会提示预计最多 1 分钟。② 兜底路径改成仓库 licenses 分支的 license-<设备码>.dat，原来那条路径不存在所以一直 404。③ 证书固定清单不再否决系统信任通过的站点，raw.githubusercontent 与 github.com 恢复可用。④ 取授权改走系统默认路由，加速器/VPN 生效，不再绑死某个网络出口。"
 }
