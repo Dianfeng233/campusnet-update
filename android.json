@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
+  "versionCode": 33,
   "versionName": "1.0.1",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v32.apk",
-  "sha256": "86b6025d3a8f1b784f39dec4cc42d080346c03db55b88b647dc9a07ae566db86",
-  "notes": "1.0.1（v32）：① 核验提示改成「正在向云端核验…（预计用时 1 分钟）」。② 日志全面脱敏：任何网址、域名一律替换成〔网址已隐藏〕〔地址已隐藏〕，检查更新和下载的每条线路只写「线路1、线路2」，不再暴露具体地址；门户地址也不再写入日志。"
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v33.apk",
+  "sha256": "2f65984d71a4e91938e7ec2edf7ee4d9d8770854e98bde2f07baed5bf184ec15",
+  "notes": "1.0.1（v33）：① 取授权改成两级：授权线路（线路1、2）任意一条抢到就立刻结束并用它的结果；两条都拿不到，才等 6 条兜底全部出结论或 1 分钟到点，再从兜底里取签发时间最新的那份。② 修复 3 天到期后从不自动核验的 bug——原来那句判断恒为假，后台核验一次都没跑过；现在巡检发现超过 3 天会自己静默核验，失败才等用户手动。③ 核验提示改为「预计用时 1 分钟」，日志里的网址、域名全部脱敏。"
 }
