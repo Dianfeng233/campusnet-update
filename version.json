@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
+  "versionCode": 32,
   "versionName": "1.0.1",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v31.apk",
-  "sha256": "7ab8d6cb372a1e74a4a1048c2cd180a5b62bba9dba14b632e858406753648fd2",
-  "notes": "1.0.1（v31）：① 联网取授权 8 条线路同时并行（2 条授权线路 + 6 条 GitHub 兜底），等每条都出结论或 60 秒到点，再取 issued 最新的那份落盘；界面会提示预计最多 1 分钟。② 兜底路径改成仓库 licenses 分支的 license-<设备码>.dat，原来那条路径不存在所以一直 404。③ 证书固定清单不再否决系统信任通过的站点，raw.githubusercontent 与 github.com 恢复可用。④ 取授权改走系统默认路由，加速器/VPN 生效，不再绑死某个网络出口。"
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@wap/CampusNet-1.0.1-v32.apk",
+  "sha256": "86b6025d3a8f1b784f39dec4cc42d080346c03db55b88b647dc9a07ae566db86",
+  "notes": "1.0.1（v32）：① 核验提示改成「正在向云端核验…（预计用时 1 分钟）」。② 日志全面脱敏：任何网址、域名一律替换成〔网址已隐藏〕〔地址已隐藏〕，检查更新和下载的每条线路只写「线路1、线路2」，不再暴露具体地址；门户地址也不再写入日志。"
 }
