@@ -1,12 +1,12 @@
 {
-    "version":  "1.4.13",
-    "minVersion":  "1.0.0",
-    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.13/campusnet-update.zip",
-    "sha256":  "1e7393b94bf4d480240702629cd6270336762cce71dbea561be1867235773f0f",
-    "size":  1094868,
-    "notes":  "修掉一闪一闪的错误框；查看状态/测试登录窗口都在程序自己进程里跑",
-    "force":  false,
-    "pub":  1,
-    "sig":  "W6hjXMjLjgi9wpe20qOKlF0LPWFHkOoIpayGq0MeU7z07N8/DvWwPcIFGFRLaXYxAZRrr0r0QZcM4AgpiiTVGasy0FWz9POZyeHBrbaClQ1Ts1XPBuY/g9CfqdDmQ5W6UKDIqngPoj6NTqkR8cSXuLqWB1sAT31zOZp3DdaEsbrUZF8WFeB8y7q59ebb6Ie+Q2VvP7B5jfjejy7dxY4qX+HC4skyXJsMglyzRX92wSBzG/ERSsU+H5SRe0oL/zExX1MY/H7JASTqOkvaDDzbDbeXFXE4Bhobgs4W/VjChp0YDJZLM6N4wiJB7hJdhqa5gpZe2BrYBA0xK9QHf9KXyw==",
-    "publishedAt":  "2026-12-27T20:36:46+08:00"
+  "version": "1.4.14",
+  "minVersion": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.14/campusnet-update.zip",
+  "sha256": "98f2c46a9c08cba9892854e84bba09d7a0a8267167cdbeebce9d864561d80989",
+  "size": 1101028,
+  "notes": "修复设置面板/工具箱/高频常驻/更新安装窗口",
+  "force": false,
+  "pub": 1,
+  "sig": "MsWCTK6FBLNPki9wjOkl13IKr/OwWTrJsUZ2FvRzqMO3s3wnEebjnRXG3+AFkdygi5kHfUL0xt7t+ntT643RzQorK3SbKzCADs1rDFNdIAb3My85BG2A/u/xeVR3JOnb+W/pQ8F4UfoyPULJNfKNyTbh/FjXXLwHMo2PsfpDn/fa09PfDIURFwtJnjPrG2mJU82ORe0CxK8uj6GGRenv6F0bBgpFA2Yrwm6hjx5npBcYlL9h8hDOZCN5vllwNaOS0/PR/uyOGxqxoMwbVk6wMgXJxurXSkJ8HA1VjrdqEBoSmqA7dEPvHyJTgjN7FXLtQwS/7DPZRNnFGPz7WSj5SA==",
+  "publishedAt": "2026-12-27T21:53:54+08:00"
 }
