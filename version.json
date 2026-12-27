@@ -1,12 +1,12 @@
 {
-  "version": "1.4.11",
-  "minVersion": "1.0.0",
-  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.11/campusnet-update.zip",
-  "sha256": "89f1882248c4ca0676cb0a1dc25d1a4665e507c9d6b1bcdf2f9a65dba9d70fec",
-  "size": 1014448,
-  "notes": "账号列表右键可添加/编辑/删除/设为默认（没选中时后三项灰显）；WiFi 列表右键可删除；WiFi 名称框带「手动输入WiFi名称」占位提示，加进去的只有用户输入的名字。",
-  "force": false,
-  "pub": 1,
-  "sig": "disTd07TxQUQvrPlcQvBqMARcmGJFtoEYywN8xvVffNsWeXZ9DkhZhd6yhGrVZbrLYUWDhNJO3yvuoN08gBu8XBJ3a6+1rJoGAs4o/OXFWuq1BhYFN+GSXDxi/39YvgnmyDbXgDmJ+f48vQhThgdurPAivye9l/RMwTOlrfpueWx45i0CJwPrbhRAE2gDWcyVffowqb7pndopzeDPr6CCb0/D1UjCFWRTtwKTCQaucNTUrq8L3IHYe0sbzVDOyeADhRVWiKwD8xzactVEOJbQn2ji47xx5svHyS2eYFf5ULmICTQomKwX5t5tRspT8iLE57PUVH2LRC3NpktrRGoWw==",
-  "publishedAt": "2026-12-27T15:01:19+08:00"
+    "version":  "1.4.12",
+    "minVersion":  "1.0.0",
+    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.12/campusnet-update.zip",
+    "sha256":  "4c8e609967cd8a6ad333891f0ca973c85445430837dffd6b03c715a1ec9bd14e",
+    "size":  1093903,
+    "notes":  "修复诊断窗口",
+    "force":  false,
+    "pub":  1,
+    "sig":  "tL1vlutF6qSApmth89SZ53J/NjlTLuxknEhiPdNtyNb+KnfXKhnY+6xU4FWBkgt3xLRrPfF/32mLkDhKcoKHm5JzGUtD3rMJ8zemqbj5c8ib7v14N2uhCkBcJyDMbFAwBTopntz6V0I6JYXfbPNKuYt3s2/O5fT0p0RDRWDX9K/e2x/7dglwxeWDk396IKv/FuY3qgna6CJzy9liDtINYZ00oWZd4pcFx6vgFB6OlPfvRqoHirRFmd8ISGHOztCGKdznwF/+FM5yrQWcEvDGVdTKxGzM/AWpNtnHd6frJFLZ0luGyzIOoShgaMIbGWVKt00Qygxe70LEky1kHL+4PA==",
+    "publishedAt":  "2026-12-27T20:12:20+08:00"
 }
