@@ -1,12 +1,12 @@
 {
-    "version":  "1.4.10",
-    "minVersion":  "1.0.0",
-    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.10/campusnet-update.zip",
-    "sha256":  "362fbbbae7b3c83aebd4cffd67c45b87cf545143c0c97c9d80908d3898f4901e",
-    "size":  962965,
-    "notes":  "v1.4.10 新增工具箱，新增「获取手机版」， WiFi 扫描一键加白名单。",
-    "force":  false,
-    "pub":  1,
-    "sig":  "LGgbKXfWBuZ94Ye8z5uzwiLnzn1s/q+mRLcqT4a1nu2XmzEziQcYCpKT8jhISGRwngpsOeL2d0evGyZET+od1pLhi4K1cCysX6XnJFxywr62wR2dhN+gTTANjQrouXmPgO/kVliC76muI0Q5tsWqph6slMqE7eEGAXoaTm/TeKufTihQmB+yfxVCoyQLMCdHOKpkvp2iAINiORY9+DLvTN1nqq3gkbk6xT7UdDqgQClJKfpdz+DajXtQApinerhRQlT6zz6HyZI0CwoFSkXbOSwVqOEbdUlepTMJtzPqaANynrHutct6s4VjW1pizIsq4vdFpiM0wiRGcTfGTXFY5g==",
-    "publishedAt":  "2026-12-10T21:00:17+08:00"
+  "version": "1.4.11",
+  "minVersion": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.11/campusnet-update.zip",
+  "sha256": "89f1882248c4ca0676cb0a1dc25d1a4665e507c9d6b1bcdf2f9a65dba9d70fec",
+  "size": 1014448,
+  "notes": "账号列表右键可添加/编辑/删除/设为默认（没选中时后三项灰显）；WiFi 列表右键可删除；WiFi 名称框带「手动输入WiFi名称」占位提示，加进去的只有用户输入的名字。",
+  "force": false,
+  "pub": 1,
+  "sig": "disTd07TxQUQvrPlcQvBqMARcmGJFtoEYywN8xvVffNsWeXZ9DkhZhd6yhGrVZbrLYUWDhNJO3yvuoN08gBu8XBJ3a6+1rJoGAs4o/OXFWuq1BhYFN+GSXDxi/39YvgnmyDbXgDmJ+f48vQhThgdurPAivye9l/RMwTOlrfpueWx45i0CJwPrbhRAE2gDWcyVffowqb7pndopzeDPr6CCb0/D1UjCFWRTtwKTCQaucNTUrq8L3IHYe0sbzVDOyeADhRVWiKwD8xzactVEOJbQn2ji47xx5svHyS2eYFf5ULmICTQomKwX5t5tRspT8iLE57PUVH2LRC3NpktrRGoWw==",
+  "publishedAt": "2026-12-27T15:01:19+08:00"
 }
