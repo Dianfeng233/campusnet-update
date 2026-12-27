@@ -1,12 +1,12 @@
 {
-    "version":  "1.4.12",
+    "version":  "1.4.13",
     "minVersion":  "1.0.0",
-    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.12/campusnet-update.zip",
-    "sha256":  "4c8e609967cd8a6ad333891f0ca973c85445430837dffd6b03c715a1ec9bd14e",
-    "size":  1093903,
-    "notes":  "修复诊断窗口",
+    "url":  "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@v1.4.13/campusnet-update.zip",
+    "sha256":  "1e7393b94bf4d480240702629cd6270336762cce71dbea561be1867235773f0f",
+    "size":  1094868,
+    "notes":  "修掉一闪一闪的错误框；查看状态/测试登录窗口都在程序自己进程里跑",
     "force":  false,
     "pub":  1,
-    "sig":  "tL1vlutF6qSApmth89SZ53J/NjlTLuxknEhiPdNtyNb+KnfXKhnY+6xU4FWBkgt3xLRrPfF/32mLkDhKcoKHm5JzGUtD3rMJ8zemqbj5c8ib7v14N2uhCkBcJyDMbFAwBTopntz6V0I6JYXfbPNKuYt3s2/O5fT0p0RDRWDX9K/e2x/7dglwxeWDk396IKv/FuY3qgna6CJzy9liDtINYZ00oWZd4pcFx6vgFB6OlPfvRqoHirRFmd8ISGHOztCGKdznwF/+FM5yrQWcEvDGVdTKxGzM/AWpNtnHd6frJFLZ0luGyzIOoShgaMIbGWVKt00Qygxe70LEky1kHL+4PA==",
-    "publishedAt":  "2026-12-27T20:12:20+08:00"
+    "sig":  "W6hjXMjLjgi9wpe20qOKlF0LPWFHkOoIpayGq0MeU7z07N8/DvWwPcIFGFRLaXYxAZRrr0r0QZcM4AgpiiTVGasy0FWz9POZyeHBrbaClQ1Ts1XPBuY/g9CfqdDmQ5W6UKDIqngPoj6NTqkR8cSXuLqWB1sAT31zOZp3DdaEsbrUZF8WFeB8y7q59ebb6Ie+Q2VvP7B5jfjejy7dxY4qX+HC4skyXJsMglyzRX92wSBzG/ERSsU+H5SRe0oL/zExX1MY/H7JASTqOkvaDDzbDbeXFXE4Bhobgs4W/VjChp0YDJZLM6N4wiJB7hJdhqa5gpZe2BrYBA0xK9QHf9KXyw==",
+    "publishedAt":  "2026-12-27T20:36:46+08:00"
 }
