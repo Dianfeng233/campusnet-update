@@ -2,9 +2,9 @@
   "version": "1.4.15",
   "minVersion": "1.4.15",
   "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@main/campusnet-update.zip",
-  "sha256": "bbef5e7217a90da024a61f8f927efc2a1f78b20d15cfd66a559e1c0292f50a59",
-  "size": 1924651,
-  "notes": "v1.4.15重构内测版。",
+  "sha256": "13c9d1471c94cfe3709f51e2cac30975514f44ffd14a07fec069c706021dd341",
+  "size": 1925374,
+  "notes": "重构内测版 v1.4.15。",
   "force": false,
-  "sig": "U6OIsjOdpJsjh/DKim/rCQ71iTqQN6zbQB28r2aDxpcftCFM1ayM8wABzGw/nGl6rc6fLfgdjsCc7ElWJRNh3KYceRjyZ6AhGqXqLLC3Zra6eqJ3av5GUc78A8rGARdk1XVC4YNTmB8j+G+Mc0r2p1ON9fl4u9KEo37ZW1TzcITNK1Yr0EiXWrI9eofc/MzN59VT0NNGNG82J+CvrZToSyyuvSyjz9HtHm8PEcASAMe4qc1R/qECEPzguU9QxfEo63teWERhnMg70ialdFJ98opZ3iu6t3Ik5y96IchPVeYGepQwKtWQ3cbrgU5YINCcQlS8ZlKj4IlKVs8XHOjrDA=="
+  "sig": "wDut+4O/VsURJqV2i7pzY5o9lSme6fj1x1OG5HHIg/AyU9wk1jFgBqGfbFSklpjdpymXhgvtA/xveVF1qYu8RfTvLYdteXFrpkOYGgXyc+llzArGqGONQKACDTEJByO1P3FXMYQrfvVR6n/saBLVw/Iy3tDzPDt/QCh+czwihE7rMmgrpfyFIwXVphr5KaVs6DZwG8int+tFtyw1eV+kAlLHRFv2FziPGZwgJ7uphNDJ5iy1Xl0ergoIjC5ybQCzg/LCL6zQ+wUv3YcHLrXUQ8qA85Ef2Rmpfo9JJojEMZU+nmGoDWnTryxcb3jo2/nTktgEmqeCBb++iNa2qZ+Vuw=="
 }
