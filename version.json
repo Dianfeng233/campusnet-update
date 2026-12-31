@@ -1,10 +1,10 @@
 {
-  "version": "1.4.15",
-  "minVersion": "1.4.15",
+  "version": "1.4.16",
+  "minVersion": "1.4.16",
   "url": "https://cdn.jsdelivr.net/gh/Dianfeng233/campusnet-update@main/campusnet-update.zip",
-  "sha256": "2608d186366b7409ab8d0e187ea4dd20466b4c465403c5e30ce50353780792b2",
-  "size": 1935712,
-  "notes": "重构内测版 v1.4.15。",
+  "sha256": "e96decd5341b86eeaa3ef30b08e6183f9deca04e0f01feed0dca4859ec7f60c2",
+  "size": 1960665,
+  "notes": "v1.4.16：修复了部分已知问题。",
   "force": false,
-  "sig": "NqJD7Aggnatr22OWVukCbwH+78k5MGD7+BkDfQA3hLFMuBnUtViz0neKe3frcwKWTeF+HE6bbONsxZ24yrbPmqri8JUdxpwKGohowy1EjjrJMJzYrDaAxvbW1HI1wj9dMKI0TvCEtf8VjtP5+kLdUisn5eQWpvV6+GRqOzAa5cKmsIuuxSEgWJHAp4vwl6ePEtx9oLhIhjW8g0PWa/W6ZtCTZL0g2r0A0noc55ehfnzTOgEuTIQuChL8z1RE71Yd8iyQwnVDHD5PYnXuJFjBLizG0x+bpMTuLAvHGWJBrcwo+pYk4wO+ovIiWCBS+SlVQsFjz6Hdn6ovfCN8izImVA=="
+  "sig": "WOSVxfUyT86GaBzP6xMTGRsDEu0fuDmtKH+5SwWo4Ke3KIwuLyEVr1fGlttM6qxzKJGgRODKFXuB4gvSRPcIocSQ0C85ZYZZuMu+T8Q7+cunRx1c+zrRm1IZwNxkyaVoe1rylNQP10JFxbyXjjnOpCZ96LrtVR+m0g4OvA34YwWd8ezmrvqTXBYNJcjec9cag0lZ803yeYly9XYbT7hHINokNUCdrIuVX9CFYmHkB9TzQok8K/bjEccFRn7DXakL8m3HNRiisA5Uui6sRP78xYwPW+m4dq3VL1NM40kAM4J+oyWbkdlA9Udl2G94VPW+cmUyEiu1bQX6hXbDcWM1DA=="
 }
